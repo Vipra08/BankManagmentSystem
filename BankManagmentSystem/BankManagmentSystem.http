@@ -1,0 +1,6 @@
+@BankManagmentSystem_HostAddress = http://localhost:5237
+
+GET {{BankManagmentSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
